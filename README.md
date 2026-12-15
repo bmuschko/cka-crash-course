@@ -23,6 +23,7 @@ All [exercises](./exercises) are numbered and live in dedicated directories star
 * 🧪 [O'Reilly: CKA Interactive Practice Labs](https://learning.oreilly.com/playlists/65351d22-34eb-4be3-9f35-d9c0b184449f/)
 * 🧪 [Killer Shell: CKA Simulator](https://killer.sh/cka)
 * 🧪 [KillerCoda: CKA Scenarios](https://killercoda.com/cka)
+* * 🧪 [KubernetesTrainer: CKA Scenarios and Mock Exam](https://kubernetestrainer.com/cka/)
 * 🧪 [Study4Exam: Certified Kubernetes Administrator Exam](https://www.study4exam.com/linux-foundation/info/cka)
 * 🧪 [RX-M: CKA Self-Study Course](https://rx-m.com/cka-online-training/)
 * 🧪 [Kubernetes debugging/troubleshooting scenarios](https://github.com/RX-M/bust-a-kube)
